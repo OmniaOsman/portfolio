@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Omnia Osman — Backend Software Engineer specializing in Node.js, NestJS, Python, Django, scalable APIs" />
+  <title>Omnia Osman — Backend Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./index.css" />
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <div class="bg-layer" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <canvas class="bg-canvas" id="bgCanvas"></canvas>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+  </div>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Omnia Osman home">
+        <span class="brand-mark">OO</span>
+        <span class="brand-name">Omnia <span>Osman</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg id="iconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" style="display:none">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg id="iconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <a class="btn btn-secondary btn-sm btn-nav-cv" href="./Omnia_Osman_Backend_Software_Engineer.pdf" target="_blank" rel="noopener noreferrer" aria-label="View CV (PDF)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" x2="8" y1="13" y2="13"></line>
+            <line x1="16" x2="8" y1="17" y2="17"></line>
+          </svg>
+          CV
+        </a>
+        <a class="btn btn-primary btn-sm btn-nav-cta" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============================================================
+         HERO
+         ============================================================ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Backend Engineer · Egypt · 3+ yrs
+          </div>
+
+          <h1>
+            Engineering the systems products <span class="gradient-text">rely on.</span>
+          </h1>
+
+          <p class="hero-copy">
+            I’m <strong>Omnia Osman</strong> — a backend software engineer building resilient APIs, and high-throughput architectures with 
+            <strong>Node.js, NestJS, Python, and Django</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">
+              Explore selected work
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="./Omnia_Osman_Backend_Software_Engineer.pdf" download="Omnia_Osman_Backend_Software_Engineer.pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" x2="12" y1="15" y2="3"></line>
+              </svg>
+              Download CV
+            </a>
+            <button class="btn btn-secondary" type="button" data-copy-email>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect width="14" height="14" x="8" y="8" rx="2"></rect>
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+              </svg>
+              Copy email
+            </button>
+          </div>
+
+          <div class="hero-meta">
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Based in Egypt (Remote-ready)
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect width="20" height="14" x="2" y="7" rx="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+              GEN-TECH · Oct 2023 – Dec 2026
+            </span>
+          </div>
+        </div>
+
+        <!-- Interactive API Explorer Card -->
+        <div class="console-card" aria-label="Interactive API preview of Omnia's profile">
+          <div class="console-top">
+            <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="console-status">
+              <span class="status-badge">200 OK</span>
+              <span>application/json</span>
+            </div>
+          </div>
+
+          <div class="console-tabs" role="tablist" aria-label="API Endpoints">
+            <button class="console-tab active" role="tab" aria-selected="true" data-tab="profile">
+              <span class="method">GET</span>/v1/omnia
+            </button>
+            <button class="console-tab" role="tab" aria-selected="false" data-tab="impact">
+              <span class="method">GET</span>/v1/impact
+            </button>
+            <button class="console-tab" role="tab" aria-selected="false" data-tab="stack">
+              <span class="method">GET</span>/v1/stack
+            </button>
+          </div>
+
+          <div class="console-body">
+            <pre id="consoleOutput"></pre>
+          </div>
+
+          <div class="console-footer">
+            <span id="consoleRoute">GET /api/v1/omnia</span>
+            <button class="copy-json" id="copyJsonBtn" type="button">Copy JSON</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SYSTEM REQUEST PIPELINE
+         ============================================================ -->
+    <section class="pipeline-section reveal" aria-label="Backend request lifecycle">
+      <div class="container">
+        <div class="pipeline-shell">
+          <div class="pipeline-head">
+            <span class="pipeline-label">Request Lifecycle · Hover any layer</span>
+            <span class="pipeline-tip" id="pipelineTip">End-to-end backend ownership, from ingress to storage.</span>
+          </div>
+
+          <div class="pipeline-track">
+            <div class="pipeline-line" aria-hidden="true"><span class="pipeline-packet"></span></div>
+
+            <div class="p-node" data-tip="Client → HTTPS, typed contracts, clean versioned responses">
+              <div class="p-node-title">client</div>
+              <div class="p-node-sub">HTTPS / WS</div>
+            </div>
+            <div class="p-node" data-tip="API Layer → REST, OAuth2, JWT, rate limiting & OpenAPI">
+              <div class="p-node-title">api_gateway</div>
+              <div class="p-node-sub">Auth &amp; routing</div>
+            </div>
+            <div class="p-node" data-tip="Service Layer → NestJS & Django REST business logic">
+              <div class="p-node-title">service</div>
+              <div class="p-node-sub">NestJS / DRF</div>
+            </div>
+            <div class="p-node" data-tip="Async Workers → Celery, BullMQ, webhooks & cron jobs">
+              <div class="p-node-title">queue</div>
+              <div class="p-node-sub">Celery / BullMQ</div>
+            </div>
+            <div class="p-node" data-tip="Data Layer → PostgreSQL, PostGIS, MongoDB, Redis & ETL">
+              <div class="p-node-title">database</div>
+              <div class="p-node-sub">SQL &amp; NoSQL</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         IMPACT METRICS
+         ============================================================ -->
+    <section class="metrics-section reveal" aria-label="Key engineering metrics">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="card metric-card spotlight">
+            <div class="metric-tag">Latency cut</div>
+            <div class="metric-value"><span>100×</span> faster</div>
+            <p class="metric-desc">Reduced a production MongoDB statistics endpoint from 1 minute down to ~600 ms.</p>
+          </div>
+          <div class="card metric-card spotlight">
+            <div class="metric-tag">Discovery</div>
+            <div class="metric-value"><span>50+</span></div>
+            <p class="metric-desc">Legacy backend modules reverse-engineered, mapped, and documented clearly.</p>
+          </div>
+          <div class="card metric-card spotlight">
+            <div class="metric-tag">Reliability</div>
+            <div class="metric-value"><span>100%</span></div>
+            <p class="metric-desc">API contract parity preserved end-to-end across a full platform rebuild.</p>
+          </div>
+          <div class="card metric-card spotlight">
+            <div class="metric-tag">Track record</div>
+            <div class="metric-value"><span>3+</span> yrs</div>
+            <p class="metric-desc">Designing, migrating, and shipping production backend systems.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         EXPERIENCE
+         ============================================================ -->
+    <section class="section reveal" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Experience</div>
+            <h2 class="section-title">Production work with measurable impact.</h2>
+          </div>
+          <p class="section-sub">
+            Owning backend architecture, database migrations, third-party integrations, and performance tuning across
+            diverse domains.
+          </p>
+        </div>
+
+        <div class="role-banner">
+          <div class="role-info">
+            <div class="role-badge">GT</div>
+            <div>
+              <div class="role-title">Back-End Developer</div>
+              <div class="role-company">GEN-TECH · Full-time</div>
+            </div>
+          </div>
+          <div class="role-date">Oct 2023 — Dec 2026</div>
+        </div>
+
+        <div class="exp-list">
+          <article class="card exp-card spotlight">
+            <div>
+              <div class="exp-meta-top">
+                <span class="exp-index">01</span>
+                <span class="exp-route">/transport</span>
+              </div>
+              <h3 class="exp-name">Srena</h3>
+              <p class="exp-domain">Mobility &amp; Ticketing Platform</p>
+            </div>
+            <div>
+              <h4 class="exp-headline">Full legacy rebuild with zero-loss production migration.</h4>
+              <p class="exp-text">
+                Re-architected a legacy taxi platform from the ground up using NestJS and PostgreSQL while preserving
+                100% API contract parity for existing clients. Executed a zero-loss production data migration bridging
+                MongoDB and PostGIS, and engineered a unified ticketing flow backed by transactional PayTabs checkout.
+              </p>
+              <div class="exp-highlights">
+                <span>Zero-loss data migration</span>
+                <span>100% API parity</span>
+                <span>Transactional checkout</span>
+              </div>
+              <div class="tags">
+                <span class="tag">NestJS</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">PostGIS</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">PayTabs</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card exp-card spotlight">
+            <div>
+              <div class="exp-meta-top">
+                <span class="exp-index">02</span>
+                <span class="exp-route">/hr</span>
+              </div>
+              <h3 class="exp-name">
+                <a class="exp-name-link" href="https://www.adepti.ai/" target="_blank" rel="noopener noreferrer">
+                  Adepti
+                </a>
+              </h3>
+              <p class="exp-domain">HR Analytics Platform</p>
+              <a class="exp-link" href="https://www.adepti.ai/" target="_blank" rel="noopener noreferrer">
+                adepti.ai
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+            <div>
+              <h4 class="exp-headline">Enterprise authentication, billing, and async automation.</h4>
+              <p class="exp-text">
+                Engineered core SaaS capabilities for an HR analytics platform — including Stripe subscription lifecycle
+                management, reliable scheduled background jobs orchestrated with Celery and Redis, and federated single
+                sign-on via Google and Microsoft Azure.
+              </p>
+              <div class="exp-highlights">
+                <span>Stripe subscriptions</span>
+                <span>Google &amp; Azure SSO</span>
+                <span>Scheduled job pipelines</span>
+              </div>
+              <div class="tags">
+                <span class="tag">Django REST</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Celery</span>
+                <span class="tag">Redis</span>
+                <span class="tag">Stripe</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card exp-card spotlight">
+            <div>
+              <div class="exp-meta-top">
+                <span class="exp-index">03</span>
+                <span class="exp-route">/education</span>
+              </div>
+              <h3 class="exp-name">
+                <a class="exp-name-link" href="https://sciencetoonz.com/" target="_blank" rel="noopener noreferrer">
+                  Science Toonz
+                </a>
+              </h3>
+              <p class="exp-domain">EdTech Learning Platform</p>
+              <a class="exp-link" href="https://sciencetoonz.com/" target="_blank" rel="noopener noreferrer">
+                sciencetoonz.com
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"></path>
+                  <path d="M7 7h10v10"></path>
+                </svg>
+              </a>
+            </div>
+            <div>
+              <h4 class="exp-headline">100× faster analytics &amp; AI-powered learning assistant.</h4>
+              <p class="exp-text">
+                Eliminated a major reporting bottleneck by re-engineering a slow MongoDB statistics endpoint from 1
+                minute down to roughly 600 ms. Built the backend for an AI assistant that streamlines homework
+                correction and generates structured lesson summaries for students and educators.
+              </p>
+              <div class="exp-highlights">
+                <span>1 min → 600 ms latency</span>
+                <span>Query optimization</span>
+                <span>AI homework &amp; summaries</span>
+              </div>
+              <div class="tags">
+                <span class="tag">NestJS</span>
+                <span class="tag">MongoDB</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS
+         ============================================================ -->
+    <section class="section reveal" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Selected Projects</div>
+            <h2 class="section-title">Systems engineered beyond the basics.</h2>
+          </div>
+          <p class="section-sub">
+            Focused backend builds exploring multi-tenancy, real-time messaging, API hardening, and multilingual search.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card spotlight">
+            <div class="project-head">
+              <div>
+                <h3 class="project-name">
+                  <a class="project-name-link" href="https://time.gen-tech.cc/" target="_blank"
+                    rel="noopener noreferrer">
+                    Time Tracker
+                  </a>
+                </h3>
+                <p class="project-sub">Multi-Tenant SaaS Architecture</p>
+                <a class="exp-link project-link" href="https://time.gen-tech.cc/" target="_blank"
+                  rel="noopener noreferrer">
+                  time.gen-tech.cc
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+              <span class="project-route">/time-tracker</span>
+            </div>
+
+            <p class="project-text">
+              Architected a multi-tenant time tracking SaaS designed for strict role isolation and traceability.
+              Features five hierarchical permission tiers, immutable audit logs, real-time live timers synchronized over
+              WebSockets, asynchronous job queues with BullMQ, and a versioned, rate-limited API containerized with
+              Docker and covered by Jest tests.
+            </p>
+
+            <div class="spec-note">
+              <div class="spec-note-head">
+                <span class="spec-note-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z" />
+                  </svg>
+                  Built with Spec Kit
+                </span>
+                <span class="spec-note-meta">Spec-driven · Vibe coding</span>
+              </div>
+              <p>
+                Built through a spec-first, AI-assisted workflow using <strong>Spec Kit</strong> — turning structured
+                specs into clean, iterable code quickly while keeping architecture and tests sharp.
+              </p>
+            </div>
+
+            <div class="tags project-tags">
+              <span class="tag tag-accent">Spec Kit</span>
+              <span class="tag">NestJS</span>
+              <span class="tag">BullMQ</span>
+              <span class="tag">WebSockets</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Jest</span>
+            </div>
+          </article>
+
+          <article class="card project-card spotlight">
+            <div class="project-head">
+              <div>
+                <h3 class="project-name">
+                  <a class="project-name-link" href="https://github.com/OmniaOsman/search-API" target="_blank"
+                    rel="noopener noreferrer">
+                    Search API
+                  </a>
+                </h3>
+                <p class="project-sub">Bilingual EN / AR Fuzzy Discovery</p>
+                <a class="exp-link project-link" href="https://github.com/OmniaOsman/search-API" target="_blank"
+                  rel="noopener noreferrer">
+                  github.com/OmniaOsman/search-API
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                    stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+              <span class="project-route">/search</span>
+            </div>
+
+            <p class="project-text">
+              Built a resilient search service covering products, brands, and categories in both English and Arabic.
+              Engineered to tolerate partial words and common misspellings so users surface the right results even on
+              imperfect queries.
+            </p>
+
+            <div class="tags project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Django REST</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SKILLS
+         ============================================================ -->
+    <section class="section reveal" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Technical Toolkit</div>
+            <h2 class="section-title">Tools I reach for in production.</h2>
+          </div>
+          <p class="section-sub">
+            Strong core in Python and TypeScript backends, backed by relational/NoSQL fluency and modern cloud
+            exploration.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-card spotlight">
+            <div class="skill-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-title">Languages &amp; Frameworks</h3>
+                <p class="skill-desc">Primary backend stack</p>
+              </div>
+            </div>
+            <div class="tags">
+              <span class="tag tag-accent">Python</span>
+              <span class="tag tag-accent">Django</span>
+              <span class="tag tag-accent">DRF</span>
+              <span class="tag tag-accent">TypeScript</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag tag-accent">NestJS</span>
+            </div>
+          </div>
+
+          <div class="card skill-card spotlight">
+            <div class="skill-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+                  <path d="M3 12A9 3 0 0 0 21 12" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-title">Data &amp; Performance</h3>
+                <p class="skill-desc">Storage, migrations &amp; tuning</p>
+              </div>
+            </div>
+            <div class="tags">
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Redis</span>
+              <span class="tag">SQL</span>
+              <span class="tag">TypeORM</span>
+              <span class="tag">ETL</span>
+              <span class="tag">Query optimization</span>
+            </div>
+          </div>
+
+          <div class="card skill-card spotlight">
+            <div class="skill-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-title">APIs &amp; Integrations</h3>
+                <p class="skill-desc">Auth, billing &amp; async flows</p>
+              </div>
+            </div>
+            <div class="tags">
+              <span class="tag">REST</span>
+              <span class="tag">OAuth2</span>
+              <span class="tag">JWT</span>
+              <span class="tag">Webhooks</span>
+              <span class="tag">Stripe</span>
+              <span class="tag">PayTabs</span>
+              <span class="tag">Swagger</span>
+              <span class="tag">Celery</span>
+            </div>
+          </div>
+
+          <div class="card skill-card wide spotlight">
+            <div class="skill-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect width="20" height="8" x="2" y="2" rx="2" />
+                  <rect width="20" height="8" x="2" y="14" rx="2" />
+                  <line x1="6" x2="6.01" y1="6" y2="6" />
+                  <line x1="6" x2="6.01" y1="18" y2="18" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-title">Working Knowledge</h3>
+                <p class="skill-desc">Infrastructure, messaging, geospatial &amp; delivery workflows</p>
+              </div>
+            </div>
+            <div class="tags">
+              <span class="tag">Docker</span>
+              <span class="tag">BullMQ</span>
+              <span class="tag">WebSockets</span>
+              <span class="tag">PostGIS</span>
+              <span class="tag">Git</span>
+              <span class="tag">Jest</span>              
+              <span class="tag">MinIO</span>
+              <span class="tag">ArangoDB</span>
+            </div>
+          </div>
+
+          <div class="card skill-card learning spotlight">
+            <div class="skill-head">
+              <div class="skill-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 2v4" />
+                  <path d="m16.2 7.8 2.9-2.9" />
+                  <path d="M18 12h4" />
+                  <path d="m16.2 16.2 2.9 2.9" />
+                  <path d="M12 18v4" />
+                  <path d="m4.9 19.1 2.9-2.9" />
+                  <path d="M2 12h4" />
+                  <path d="m4.9 4.9 2.9 2.9" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="skill-title">Learning Now</h3>
+                <p class="skill-desc">Expanding into cloud &amp; full-stack</p>
+              </div>
+            </div>
+            <div class="tags">
+              <span class="tag">Google Cloud</span>
+              <span class="tag">React</span>
+              <span class="tag">Next.js</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT
+         ============================================================ -->
+    <section class="contact-section reveal" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for select projects &amp; engineering roles
+          </div>
+          <h2 id="contact-title">Let’s build something <span class="gradient-text">built to last.</span></h2>
+          <p>
+            Whether you’re scaling an API, untangling a legacy codebase, or hiring a backend engineer who cares deeply
+            about reliability and clean contracts — I’d love to hear from you.
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:omniaosman4@gmail.com">
+              omniaosman4@gmail.com
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="./Omnia_Osman_Backend_Software_Engineer.pdf" download="Omnia_Osman_Backend_Software_Engineer.pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" x2="12" y1="15" y2="3"></line>
+              </svg>
+              Download CV
+            </a>
+            <button class="btn btn-secondary" type="button" data-copy-email>
+              Copy email
+            </button>
+            <a class="btn btn-secondary" href="https://github.com/OmniaOsman" target="_blank" rel="noopener noreferrer">
+              GitHub
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="https://linkedin.com/in/omniaosman" target="_blank"
+              rel="noopener noreferrer">
+              LinkedIn
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M7 17 17 7"></path>
+                <path d="M7 7h10v10"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="container">
+    <footer>
+      <span>© 2026 Omnia Osman · Backend Software Engineer</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2.6"
+      stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </svg>
+    <span id="toastText">Copied to clipboard</span>
+  </div>
+
+  <script src="./index.js" defer></script>
+</body>
+
+</html>
